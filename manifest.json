@@ -1,0 +1,10 @@
+{
+  "id": "deepseek-harness-bridge",
+  "name": "DeepSeek Harness Bridge",
+  "version": "1.0.0",
+  "minAppVersion": "1.5.0",
+  "description": "Open a self-hosted DeepSeek Harness instance inside Obsidian.",
+  "author": "TaiLaiCai",
+  "authorUrl": "https://github.com/TaiLaiCai",
+  "isDesktopOnly": false
+}
