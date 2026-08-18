@@ -46,3 +46,4 @@ This plugin is intentionally dependency-free: `main.js` uses only the Obsidian A
 ## License
 
 MIT — see [LICENSE](LICENSE).
+# test
